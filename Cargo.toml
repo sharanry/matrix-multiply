@@ -1,0 +1,16 @@
+[package]
+name = "matrix_multiply"
+version = "0.1.0"
+edition = "2021"
+description = "Low-level matrix multiplication primitives in Rust"
+authors = ["Your Name <your.email@example.com>"]
+
+[dependencies]
+metal = "0.30"
+objc = "0.2"
+core-graphics = "0.23"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
